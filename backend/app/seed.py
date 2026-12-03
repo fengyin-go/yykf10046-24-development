@@ -663,5 +663,11 @@ SEED_ROWS: dict[str, list[dict[str, Any]]] = {
   '处理状态': '超时提醒样例3',
   '登记编号': 'OVER-0003',
   '负责人': '超时提醒样例3',
-  '附注': '超时提醒样例3'}]
+  '附注': '超时提醒样例3'}],
+    # 指标结算单领域的内部集合：结算单（settlement）由工作台与资源路由直接暴露；
+    # grid_report 存冻结的对照格子报告快照；settlement_ref 存报告引用/入账引用。
+    # 初始为空，验收场景通过结算接口写入。
+    "settlement": [],
+    "grid_report": [],
+    "settlement_ref": [],
 }

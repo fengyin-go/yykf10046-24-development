@@ -11,6 +11,7 @@ from app.services.confidence import ConfidenceService
 from app.services.review import ReviewService
 from app.services.feedback import FeedbackService
 from app.services.metric import MetricService
+from app.services.settlement import SettlementService
 from app.services.entity import EntityService
 from app.services.keyword import KeywordService
 from app.services.batch import BatchService
@@ -33,6 +34,7 @@ SERVICES: dict[str, BaseModuleService] = {
     "review": ReviewService(),
     "feedback": FeedbackService(),
     "metric": MetricService(),
+    "settlement": SettlementService(),
     "entity": EntityService(),
     "keyword": KeywordService(),
     "batch": BatchService(),
